@@ -94,3 +94,11 @@ a{
     color: var(--cream);
     text-decoration: none;
 }
+
+
+/*header and navigation styles */
+
+.site-header{
+    text-align: center;
+    padding: 25px, 50px, 20px;
+}
