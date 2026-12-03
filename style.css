@@ -65,3 +65,7 @@ body{
     margin: 0 auto;
     line-height: 20px;
 }
+
+section{
+    padding: 20px 50px;
+}
