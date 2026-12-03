@@ -71,7 +71,7 @@ body{
 }
 
 section{
-    padding: 20px 50px;
+    padding: 20px 30px;
 }
 
 h1{
@@ -132,4 +132,9 @@ a{
     width: 200px;
     height: auto;
     display: block;
+}
+.hero-text p{
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 30px;
 }
