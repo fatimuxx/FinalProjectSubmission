@@ -61,4 +61,7 @@ body{
     background-color: var(--green);
     color: var(--cream);
     font-family: var(--font);
+    width: 1280px;
+    margin: 0 auto;
+    line-height: 20px;
 }
