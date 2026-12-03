@@ -54,4 +54,11 @@ table {
     --green: #003E1F;
     --cream: #E4E0C4;
     --white: #FFFFFF;
+    --font: 'Kavoon', cursive;
+}
+
+body{
+    background-color: var(--green);
+    color: var(--cream);
+    font-family: var(--font);
 }
