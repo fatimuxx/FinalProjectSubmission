@@ -102,3 +102,12 @@ a{
     text-align: center;
     padding: 25px, 50px, 20px;
 }
+.site-header nav ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+site-header nav li{
+    width: 200px;
+}
