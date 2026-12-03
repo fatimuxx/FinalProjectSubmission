@@ -63,7 +63,7 @@ table {
 
 body{
     background-color: var(--green);
-    color: var(--cream);
+    color: var(--white);
     font-family: var(--font);
     width: 1280px;
     margin: 0 auto;
@@ -100,14 +100,11 @@ a{
 
 .site-header{
     text-align: center;
-    padding: 25px, 50px, 20px;
+   
 }
 .site-header nav ul{
     display: flex;
     justify-content: space-between;
     gap: 20px;
 
-}
-site-header nav li{
-    width: 200px;
 }
