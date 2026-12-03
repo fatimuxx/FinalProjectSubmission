@@ -126,12 +126,13 @@ a{
     margin: 0 auto;
     overflow: hidden;
     margin-bottom: 30px;
+    align-items: center;
 }
 .cycle-slideshow img{
     display: block;
     width: 200px;
     height: auto;
-    display: block;
+    display: flex;
 }
 .hero-text p{
     font-size: 20px;

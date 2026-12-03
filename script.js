@@ -14,4 +14,4 @@ $(function() {
 
 //Menu items won't load until loadMenu() is called on page load//
 //when .favorite button is clicked, item will be added to favorites list//
-
+$()
