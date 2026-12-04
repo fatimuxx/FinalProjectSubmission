@@ -33,3 +33,10 @@ function startAccordion() {
     });
 
 }
+
+//slideshow pause//
+
+function slideShowPause() {
+    
+});
+}
