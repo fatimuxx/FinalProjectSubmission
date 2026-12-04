@@ -21,7 +21,15 @@ $("#menu-items").on("click", ".favorite-btn", toggleFavorite);
 
 //starting the accordion widget//
 function startAccordion() {
+    $("#accordion").accordion({
+        //to close
+        collapsible: true,  
+        //panels closed first
+        active: false,
+        //content height will adjust to fit content
+        heightStyle: "content",
+        //speed
+        animation: 200  
+    });
 
-
-});
 }
