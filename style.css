@@ -139,3 +139,12 @@ a{
     line-height: 30px;
     margin-bottom: 30px;
 }
+
+/*menu item styles*/
+
+#menu-items{
+    display:grid;
+    grid-template-columns: 400px 400px 400px;
+    gap:40px;
+}
+

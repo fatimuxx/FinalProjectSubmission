@@ -36,7 +36,7 @@ function startAccordion() {
 
 //slideshow pause on click//
 
-function slideShowPause() {
+function SlideShowPause() {
     let $slideshow = $(".cycle-slideshow");
 
     $slideshow.on("click", function() {
@@ -80,12 +80,10 @@ function loadMenu() {
 function buildMenuItem(item) {
     return `
     <article class = "menu-item">
-    <img src="" alt="">
-    <h3></h3>
-    <p></p>
-    <p><strong></strong></p>
-    <button type="button" class="favorite-btn" data-name="" aria-pressed="false"
-    Add to Favorites
-    </button>
+    <img src="${item.image}" alt="${item.alt}">
+    <h3>${item.name}</h3>
+    <p>${item.description}</p>
+    <p><strong>$${item.price}</strong></p>
+    <button type="button" class="favorite-btn" data-name="${item.name}" aria-pressed="false">Add to Favorites</button>
     </article>`;
 }
