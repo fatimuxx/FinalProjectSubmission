@@ -11,11 +11,9 @@ $(function() {
     loadMenu();
     loadFavorites();
 
-
-//Menu items won't load until loadMenu() is called on page load//
-//when .favorite button is clicked, item will be added to favorites list//
-
-$("#menu-items").on("click", ".favorite-btn", toggleFavorite);
+    //Menu items won't load until loadMenu() is called on page load//
+    //when .favorite button is clicked, item will be added to favorites list//
+    $("#menu-items").on("click", ".favorite-btn", toggleFavorite);
 });
 
 
@@ -111,11 +109,14 @@ function toggleFavorite(e){
 }
 
 //this will read from the web storage
+function loadFavorites() {
+    displayFavorites();
+}
+
 function displayFavorites() {
   let $list = $("#favoriteList");
   let $message = $("#favoriteMsg");
   let stored = localStorage.getItem("favorites");
-
 
   //when user visits for first time it is null//
   favorites = [];
@@ -124,16 +125,21 @@ function displayFavorites() {
       let parsed = JSON.parse(stored);
       if (Array.isArray(parsed)) {
         favorites = parsed;
-      } catch (error) {
-        console.error("Failed to load favorites", e);
       }
+    } catch (error) {
+      console.error("Failed to load favorites", error);
     }
+  }
 
-    //clearing list
-    $list.empty();
+  //clearing list
+  $list.empty();
 
-    if(favorites.length === 0) {
-        $message.text().show();
-    }else{
-        
-    }
+  if(favorites.length === 0) {
+      $message.text("Tap \"Add to Favorites\" to save items here.").show();
+  }else{
+      $message.hide();
+      for(let name of favorites){
+          $("<li>").text(name).appendTo($list);
+      }
+  }
+}
