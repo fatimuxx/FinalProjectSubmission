@@ -78,5 +78,12 @@ function loadMenu() {
 
 //function to build menu item html//
 function buildMenuItem(item) {
-    return ``;
+    return `
+    <article class = "menu-item">
+    <img src="" alt="">
+    <h3></h3>
+    <p></p>
+    <p><strong></strong></p>
+    </article>
+    `;
 }
