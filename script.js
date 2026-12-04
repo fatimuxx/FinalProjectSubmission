@@ -48,3 +48,9 @@ function slideShowPause() {
         }
     });
 }
+
+
+//loading menu items from json//
+
+function loadMenu() {
+    let $menu = $("#menu-items");
