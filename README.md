@@ -1,4 +1,4 @@
-##GENAI Disclosure
+## GEN AI Disclosure
 
 
 
