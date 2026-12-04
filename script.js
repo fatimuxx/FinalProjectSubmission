@@ -34,8 +34,16 @@ function startAccordion() {
 
 }
 
-//slideshow pause//
+//slideshow pause on click//
 
 function slideShowPause() {
     let $slideshow = $(".cycle-slideshow");
+
+    $slideshow.on("click", function() {
+        if (){
+
+        }else{
+            
+        }
+    });
 }
