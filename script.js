@@ -152,5 +152,9 @@ function updateSavedButtons() {
         let $btn = $(this);
         let isSaved = favorites.indexOf($btn.data("name")) !== -1;
 
+        $btn.toggleClass("is-Saved", isSaved);
+        $btn.attr("aria-pressed", isSaved);
+        $btn.text(isSaved ? "Remove from Favorites" : "Add to Favorites");
+
     });
 }
