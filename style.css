@@ -173,6 +173,9 @@ a{
     background-color: var(--green);
     color: var(--white);
 }
+
+
+
 /*accordion styles */
 
 #accordion{
@@ -190,4 +193,11 @@ a{
     padding: 20px;
     background-color: var(--white);
     color: var(--green);
+}
+
+
+/*favorite list */
+
+#favoritesList{
+    margin-bottom: 30px;
 }
