@@ -156,7 +156,18 @@ a{
     flex-direction: column;
     padding: 20px;
 }
-
+.favorite-btn{
+    background-color: var(--cream);
+    color: var(--green);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.favorite-btn[aria-pressed="true"]{
+    background-color: var(--green);
+    color: var(--white);
+}
 
 /*accordion styles */
 
