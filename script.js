@@ -56,5 +56,6 @@ function loadMenu() {
     let $menu = $("#menu-items");
 
     $.ajax({
-        
+        url: "data/menu.json",
+        dataType: "json",
     })
