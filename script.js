@@ -128,4 +128,12 @@ function displayFavorites() {
         console.error("Failed to load favorites", e);
       }
     }
-}
+
+    //clearing list
+    $list.empty();
+
+    if(favorites.length === 0) {
+        $message.text().show();
+    }else{
+        
+    }
