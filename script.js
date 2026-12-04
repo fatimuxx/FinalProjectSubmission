@@ -75,3 +75,8 @@ function loadMenu() {
         console.error("Failed to load menu items:", jqXHR.statusText);
     });
 }
+
+//function to build menu item html//
+function buildMenuItem(item) {
+    return ``;
+}
