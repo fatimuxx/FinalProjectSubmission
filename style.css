@@ -148,3 +148,21 @@ a{
     gap:40px;
 }
 
+/*accordion styles */
+
+#accordion{
+    width: 100%;
+}
+#accordion .ui-accordion-header{
+    background-color: var(--cream);
+    color: var(--green);
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#accordion .ui-accordion-content{
+    padding: 20px;
+    background-color: var(--white);
+    color: var(--green);
+}
