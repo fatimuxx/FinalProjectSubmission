@@ -149,12 +149,16 @@ a{
 }
 #menu-items img{
     width: 200px;
-    height: auto;
+    height: 200px;
+    object-fit: cover;
 }
 .menu-item{
     display: flex;
     flex-direction: column;
     padding: 20px;
+    height: 100%;
+    justify-content: space-between;
+    border: 1px solid var(--cream);
 }
 .favorite-btn{
     background-color: var(--cream);
