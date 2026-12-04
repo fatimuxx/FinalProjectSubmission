@@ -80,10 +80,10 @@ function loadMenu() {
 function buildMenuItem(item) {
     return `
     <article class = "menu-item">
-    <img src="${item.image}" alt="${item.alt    }">
+    <img src="${item.image}" alt="${item.alt}">
     <h3>${item.name}</h3>
     <p>${item.description}</p>
-    <p><strong>$${item.price}</strong></p>
+    <p><strong>${item.price}</strong></p>
     <button type="button" class="favorite-btn" data-name="${item.name}" aria-pressed="false">Add to Favorites</button>
     </article>`;
 }
