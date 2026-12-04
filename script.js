@@ -148,7 +148,9 @@ function displayFavorites() {
 //styling matching for favorite buttons and says if its saved //
 
 function updateSavedButtons() {
-    $().each(function(){
-        
+    $(".favorite-btn").each(function(){
+        let $btn = $(this);
+        let isSaved = favorites.indexOf($btn.data("name")) !== -1;
+
     });
 }
