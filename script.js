@@ -143,3 +143,12 @@ function displayFavorites() {
       }
   }
 }
+
+
+//styling matching for favorite buttons and says if its saved //
+
+function updateSavedButtons() {
+    $().each(function(){
+        
+    });
+}
