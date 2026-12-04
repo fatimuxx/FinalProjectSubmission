@@ -102,6 +102,12 @@ function toggleFavorite(e){
         //remove from favorites
         favorites.splice(index, 1);
     }
+    
+    //saves whole array
+    localStorage.setItem("favorites", JSON.stringify(favorites));
 
+    displayFavorites();
+    updateSavedButtons();
+}
 
 }
