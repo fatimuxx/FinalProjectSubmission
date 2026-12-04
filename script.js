@@ -98,6 +98,9 @@ function toggleFavorite(e){
     if(index === -1){
         //not saved yet, add to favorites
         favorites.push(name);
+    }else{
+        //remove from favorites
+        favorites.splice(index, 1);
     }
 
 
