@@ -87,3 +87,9 @@ function buildMenuItem(item) {
     <button type="button" class="favorite-btn" data-name="${item.name}" aria-pressed="false">Add to Favorites</button>
     </article>`;
 }
+
+
+//favorites functionality//
+function toggleFavorite(e){
+    
+}

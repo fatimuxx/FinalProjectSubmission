@@ -7,6 +7,70 @@
         "price": "$7.00",
         "image": "images/latte.jpg",
         "alt": "hot latte in cafe"
-    }
+    },
+    {
+        "id": 2,
+        "name": "Iced Latte",
+        "description": "An iced latte made with espresso and chilled milk. Add any flavor syrups or toppings as desired.",
+        "price": "$7.00",
+        "image": "images/icelatte.jpg",
+        "alt": "iced latte in cafe"
+    },
+     {
+        "id": 3,
+        "name": "Natural Juices",
+        "description": "Freshly squeezed natural juices. Choose from a variety of fruits and combinations.",
+        "price": "$6.00",
+        "image": "images/juices.jpg",
+        "alt": "natural juices in cafe"
+    },
+    {
+        "id": 4,
+        "name": "Classic Shakes",
+        "description": "Classic shakes made with milk, ice cream, and your choice of flavors.",
+        "price": "$8.00",
+        "image": "images/shake.jpg",
+        "alt": "classic shakes in cafe"
+    },
+    {
+        "id": 5,
+        "name": "Matcha Latte",
+        "description": "A hot or iced matcha latte made with matcha powder and steamed milk. Add any flavor syrups or toppings as desired.",
+        "price": "$8.00",
+        "image": "images/matcha.jpg",
+        "alt": "matcha latte in cafe"
+    },
+    {
+        "id": 6,
+        "name": "Sandwiches",
+        "description": "Delicious sandwiches made with fresh ingredients and your choice of fillings.",
+        "price": "$12.00",
+        "image": "images/sandwhiches.jpg",
+        "alt": "sandwiches in cafe"
+    },
+    {
+        "id": 7,
+        "name": "Pastries",
+        "description": "Delicious pastries made with fresh ingredients and your choice of flavors.",
+        "price": "$5.50",
+        "image": "images/pastries.jpg",
+        "alt": "pastries in cafe"
+    },
+    {
+        "id": 8,
+        "name": "Salads",
+        "description": "Fresh salads made with a variety of greens, vegetables, and your choice of dressings.",
+        "price": "$9.00",
+        "image": "images/salad.jpg",
+        "alt": "salads in cafe"
+    },
+    {
+        "id": 9,
+        "name": "Seasonal Drinks",
+        "description": "Seasonal drinks made with fresh ingredients and your choice of flavors. Ask our staff for the current seasonal options.",
+        "price": "$7.00",
+        "image": "images/seasonal.jpg",
+        "alt": "seasonal drinks in cafe"
+    }  
 ]
 }
