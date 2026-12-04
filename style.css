@@ -140,7 +140,7 @@ a{
     margin-bottom: 30px;
 }
 
-/*menu item styles*/
+/*menu item styles and favorite button*/
 
 #menu-items{
     display:grid;
@@ -151,6 +151,12 @@ a{
     width: 200px;
     height: auto;
 }
+.menu-item{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
 
 /*accordion styles */
 
