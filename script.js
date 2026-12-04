@@ -37,6 +37,5 @@ function startAccordion() {
 //slideshow pause//
 
 function slideShowPause() {
-    
-});
+    let $slideshow = $(".cycle-slideshow");
 }
