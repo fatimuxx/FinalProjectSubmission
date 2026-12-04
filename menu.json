@@ -4,7 +4,7 @@
         "id": 1,
         "name": "Hot Latte",
         "description": "A hot latte made with espresso and steamed milk. Add any flavor syrups or toppings as desired.",
-        "price": "$7.00"
+        "price": "$7.00",
         "image": "images/latte.jpg",
         "alt": "hot latte in cafe"
     }

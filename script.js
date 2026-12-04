@@ -56,7 +56,7 @@ function loadMenu() {
     let $menu = $("#menu-items");
 
     $.ajax({
-        url: "data/menu.json",
+        url: "menu.json",
         dataType: "json",
     }).done(function(data) {
         let html = "";
@@ -80,7 +80,7 @@ function loadMenu() {
 function buildMenuItem(item) {
     return `
     <article class = "menu-item">
-    <img src="${item.image}" alt="${item.alt}">
+    <img src="${item.image}" alt="${item.alt    }">
     <h3>${item.name}</h3>
     <p>${item.description}</p>
     <p><strong>$${item.price}</strong></p>
