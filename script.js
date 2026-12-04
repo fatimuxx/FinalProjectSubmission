@@ -91,8 +91,14 @@ function buildMenuItem(item) {
 
 //favorites functionality//
 function toggleFavorite(e){
+    //name will be stored when button is clicked
     let name = $(e.currentTarget).data("name");
     let index = favorites.indexOf(name);
+
+    if(index === -1){
+        //not saved yet, add to favorites
+        favorites.push(name);
+    }
 
 
 }
