@@ -124,5 +124,8 @@ function displayFavorites() {
       let parsed = JSON.parse(stored);
       if (Array.isArray(parsed)) {
         favorites = parsed;
+      } catch (error) {
+        console.error("Failed to load favorites", e);
       }
+    }
 }
