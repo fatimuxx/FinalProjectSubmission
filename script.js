@@ -84,6 +84,8 @@ function buildMenuItem(item) {
     <h3></h3>
     <p></p>
     <p><strong></strong></p>
-    </article>
-    `;
+    <button type="button" class="favorite-btn" data-name="" aria-pressed="false"
+    Add to Favorites
+    </button>
+    </article>`;
 }
