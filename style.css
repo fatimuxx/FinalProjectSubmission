@@ -122,17 +122,17 @@ a{
     display:flex;
     gap:15px;
     width: 100%;
-    max-width: 1280px;
     margin: 0 auto;
     overflow: hidden;
     margin-bottom: 30px;
-    align-items: center;
+    
 }
 .cycle-slideshow img{
     display: block;
-    width: 200px;
+    width: 350px;
     height: auto;
     display: flex;
+    
 }
 .hero-text p{
     font-size: 20px;
