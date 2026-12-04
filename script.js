@@ -17,3 +17,11 @@ $(function() {
 
 $("#menu-items").on("click", ".favorite-btn", toggleFavorite);
 });
+
+
+//starting the accordion widget//
+function startAccordion() {
+
+
+});
+}
