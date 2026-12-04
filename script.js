@@ -58,4 +58,20 @@ function loadMenu() {
     $.ajax({
         url: "data/menu.json",
         dataType: "json",
-    })
+    }).done(function(data) {
+        let html = "";
+
+        for(let item of data.items){
+            html += buildMenuItem(item);
+        }
+        $menu.html(html);
+
+        //adding button click event for favorites
+
+        updateSavedButtons();
+    }).fail(function(jqXHR) {
+        //adding error msg
+        $menu.html("<p>Sorry, failed to load menu items.</p>");
+        console.error("Failed to load menu items:", jqXHR.statusText);
+    });
+}
