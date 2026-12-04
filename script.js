@@ -54,3 +54,7 @@ function slideShowPause() {
 
 function loadMenu() {
     let $menu = $("#menu-items");
+
+    $.ajax({
+        
+    })
