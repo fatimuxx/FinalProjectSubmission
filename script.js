@@ -115,4 +115,14 @@ function displayFavorites() {
   let $list = $("#favoriteList");
   let $message = $("#favoriteMsg");
   let stored = localStorage.getItem("favorites");
+
+
+  //when user visits for first time it is null//
+  favorites = [];
+  if (stored) {
+    try {
+      let parsed = JSON.parse(stored);
+      if (Array.isArray(parsed)) {
+        favorites = parsed;
+      }
 }
