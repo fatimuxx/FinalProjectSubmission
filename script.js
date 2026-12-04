@@ -91,5 +91,8 @@ function buildMenuItem(item) {
 
 //favorites functionality//
 function toggleFavorite(e){
-    
+    let name = $(e.currentTarget).data("name");
+    let index = favorites.indexOf(name);
+
+
 }
