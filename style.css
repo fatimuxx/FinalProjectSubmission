@@ -169,7 +169,10 @@ a{
     background-color: var(--green);
     color: var(--white);
 }
-
+.favorite-btn.is-saved{
+    background-color: var(--green);
+    color: var(--white);
+}
 /*accordion styles */
 
 #accordion{
