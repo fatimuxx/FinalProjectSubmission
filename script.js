@@ -110,4 +110,9 @@ function toggleFavorite(e){
     updateSavedButtons();
 }
 
+//this will read from the web storage
+function displayFavorites() {
+  let $list = $("#favoriteList");
+  let $message = $("#favoriteMsg");
+  let stored = localStorage.getItem("favorites");
 }
